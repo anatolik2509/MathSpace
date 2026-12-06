@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+:root {
+  --background: #131313;
+  --foreground: #211e27;
+  --surface: #2c6875;
+  --border: #303047;
+  --text-primary: #ffffff
+}
+
+/*@media (prefers-color-scheme: dark) {*/
+/*  :root {*/
+/*    --background: #211e27;*/
+/*    --foreground: #ededed;*/
+/*    --border: #232131;*/
+/*    --text-primary: #ffffff*/
+/*  }*/
+/*}*/
+
+@theme inline {
+  --color-primary: var(--foreground);
+  --color-primary-light: color-mix(in oklch, var(--color-primary), purple 10%);
+  --color-primary-dark: color-mix(in oklch, var(--color-primary), black 10%);
+  --color-secondary: var(--surface);
+  --color-secondary-light: color-mix(in oklch, var(--color-secondary), cyan 20%);
+  --color-secondary-dark: color-mix(in oklch, var(--color-secondary), black 20%);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-border: var(--border);
+  --сolor-content-primary: var(--text-primary);
+
+  --font-sans: var(--font-geist-sans);
+  --font-mono: var(--font-geist-mono);
+
+  --text-title: 2.5rem;
+  --text-title--font-weight: 700;
+  --text-h1: 1.5rem;
+  --text-h2: 1.2rem;
+}
+
+body {
+  background: var(--background);
+  color: var(--text-primary);
+  border-color: var(--border);
+  font-family: Arial, Helvetica, sans-serif;
+}
